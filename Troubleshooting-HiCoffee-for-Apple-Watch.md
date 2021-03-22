@@ -1,6 +1,9 @@
-# Troubleshooting HiCoffee for Apple Watch
+# Table of Contents
+- ["HiCoffee for Apple Watch stops syncing with iPhone"](#-hicoffee-for-apple-watch-stops-syncing-with-iphone)
+- ["The Apple Watch app can't be installed"](#-hicoffees-apple-watch-app-cant-be-installed)
+- ["HiCoffee's watchface is not up to date."](#-the-data-on-hicoffees-watchface--is-not-up-to-date)
 
-## "HiCoffee for Apple Watch stops syncing with iPhone"
+## 🤔 "HiCoffee for Apple Watch stops syncing with iPhone"
 
 ### 1. Make sure you have enabled iCloud and iCloud Drive
 
@@ -30,14 +33,14 @@ Sometimes there are syncing issues between Apple Watch and iPhone due to system 
 Please open the HiCoffee app on your Apple Watch, swipe to the rightmost page and tap the "Sync Now" button. This will give you a clear error message. Please record this error message and send us feedback in the HiCoffee iPhone app in the appropriate way.
 
 
-## "HiCoffee's Apple Watch app can't be installed"
+## 🤔 "HiCoffee's Apple Watch app can't be installed"
 
 Please make sure that your devices and current os version meet the requirements for installing HiCoffee app. You can find that requirements in the "Compatibility" section of [HiCoffee product page](https://apps.apple.com/cn/app/id1507361706).
 
 If the app still does not install properly, please restart your iPhone and Apple Watch and try again.
 
 
-## "The data on HiCoffee's watchface  is not up to date."
+## 🤔 "The data on HiCoffee's watchface is not up to date."
 
 The watchOS has strict limits on how often the complications can be updated for power saving purposes. The data recorded on your iPhone is not updated to the watchface immediately.
 
