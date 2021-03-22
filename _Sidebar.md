@@ -1,9 +1,9 @@
 ### ToC
 
-- [FAQ](/gongzhang/HiCoffeeApp/wiki)
+- [Home](/gongzhang/HiCoffeeApp/wiki)
 
 ---
 
 ### 目录
 
-- [常见问题](/gongzhang/HiCoffeeApp/wiki)
+- [首页](/gongzhang/HiCoffeeApp/wiki)
